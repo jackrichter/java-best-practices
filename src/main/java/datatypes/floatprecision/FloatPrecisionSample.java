@@ -6,8 +6,7 @@ import java.math.BigDecimal;
 /// # ***For precision calculations, especially dealing with money, use BigDecimal***
 public class FloatPrecisionSample {
 
-    static void main(String[] args) {
-
+    public static void main(String[] args) {
         showBadPractice();
         showBetterPracticeWithIntegers();
         showBestPracticeWithBigDecimal();
